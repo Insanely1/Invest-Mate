@@ -116,7 +116,7 @@ const Dashboard2 = () => {
           <input
             type="text"
             placeholder="Search Stock Symbol"
-            className="border p-2 rounded w-full"
+            className="border p-3 rounded w-full"
             value={searchTxt}
             onChange={(e) => setSearchTxt(e.target.value)}
           />
