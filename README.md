@@ -42,58 +42,8 @@ Built with best practices for scalability and maintainability.
 Intuitive and Responsive UI
 Crafted for both mobile and desktop users.
 
-🖥️ Demo & Code
-🔗 Live App: Portfolio Tracker
-🔗 GitHub Repository: capx
 
-🛠️ Setup Guide
-Follow these steps to run the application locally:
 
-1️⃣ Clone the Repository
-bash
-Copy
-Edit
-git clone https://github.com/Anushksinghrajput/capx.git  
-2️⃣ Set Up Frontend
-Navigate to the frontend directory:
-bash
-Copy
-Edit
-cd frontend  
-Install dependencies:
-bash
-Copy
-Edit
-npm install  
-Start the development server:
-bash
-Copy
-Edit
-npm start  
-3️⃣ Set Up Backend
-Navigate to the backend directory:
-bash
-Copy
-Edit
-cd backend  
-Build the project:
-bash
-Copy
-Edit
-mvn clean install  
-Start the backend server:
-bash
-Copy
-Edit
-mvn spring-boot:run  
-4️⃣ Configure MySQL
-Update application.properties with your MySQL credentials.
-
-5️⃣ Run the App Locally
-Frontend: http://localhost:3000
-Backend: http://localhost:8080
-Deployed : https://capx-anushka-singh-rajputs-projects.vercel.app/
-📧 Contact
 
 For any questions or feedback, feel free to reach out at:
 Email: anushkasinghrajputt@gmail.com
